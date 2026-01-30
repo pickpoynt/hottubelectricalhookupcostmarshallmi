@@ -105,18 +105,19 @@ const Header = () => {
               <a href="/#about" className="text-slate-600 hover:text-orange-600 transition-colors font-medium py-2" onClick={() => setMobileMenuOpen(false)}>
                 Why Us
               </a>
-              <a href="/#contact" className="text-slate-600 hover:text-orange-600 transition-colors font-medium py-2" onClick={() => setMobileMenuOpen(false)}
+              <a href="/#contact" className="text-slate-600 hover:text-orange-600 transition-colors font-medium py-2" onClick={() => setMobileMenuOpen(false)}>
+                Contact
               </a>
-            <Button className="w-full bg-orange-600 hover:bg-orange-700 text-white" size="lg" asChild>
-              <a href="tel:8777921410" className="flex items-center justify-center gap-2">
-                <Phone className="w-5 h-5" />
-                (877) 792-1410
-              </a>
-            </Button>
-          </nav>
+              <Button className="w-full bg-orange-600 hover:bg-orange-700 text-white" size="lg" asChild>
+                <a href="tel:8777921410" className="flex items-center justify-center gap-2">
+                  <Phone className="w-5 h-5" />
+                  (877) 792-1410
+                </a>
+              </Button>
+            </nav>
           </div>
         )}
-    </div>
+      </div>
     </header >
   );
 };
