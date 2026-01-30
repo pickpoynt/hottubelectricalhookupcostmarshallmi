@@ -3,51 +3,51 @@ import { Droplets, Home, Wrench, Shield, Settings, AlertTriangle, Clock, DollarS
 const services = [
   {
     icon: Droplets,
-    title: "Backflow Device Testing",
-    description: "Comprehensive testing of all backflow prevention devices to ensure proper operation and compliance with Idaho DEQ standards.",
-    link: "#backflow-info"
+    title: "Emergency Pump Repair",
+    description: "24/7 emergency ejector pump repair services for Augusta homes. Fast response to prevent basement flooding and sewage backup disasters.",
+    link: "#pump-info"
   },
   {
     icon: Shield,
-    title: "Annual Compliance Testing",
-    description: "Mandatory annual testing services to meet Boise municipal requirements and maintain your property's water safety compliance.",
-    link: "#backflow-info"
+    title: "Sewage Pump Replacement",
+    description: "Complete ejector pump replacement with high-quality pumps designed for reliable sewage handling in Richmond County basements.",
+    link: "#pump-info"
   },
   {
     icon: Settings,
-    title: "Device Installation",
-    description: "Professional installation of new backflow prevention devices for residential, commercial, and industrial applications.",
-    link: "#backflow-info"
+    title: "Float Switch Repair",
+    description: "Expert float switch diagnosis and replacement to restore automatic pump operation and prevent overflow emergencies.",
+    link: "#pump-info"
   },
   {
     icon: Wrench,
-    title: "Repair & Maintenance",
-    description: "Expert repair services and routine maintenance to keep your backflow prevention systems operating at peak efficiency.",
-    link: "#backflow-info"
+    title: "Pump Basin Cleaning",
+    description: "Professional basin cleaning and debris removal to prevent clogs, odors, and pump failure in your ejector system.",
+    link: "#pump-info"
   },
   {
     icon: AlertTriangle,
-    title: "Risk Assessment",
-    description: "Comprehensive evaluation of your property's cross-connection risks and recommendations for appropriate backflow prevention solutions.",
-    link: "#backflow-info"
+    title: "Check Valve Service",
+    description: "Check valve inspection, repair, and replacement to prevent sewage backflow into your basement pump basin.",
+    link: "#pump-info"
   },
   {
     icon: Home,
-    title: "Residential Services",
-    description: "Specialized backflow testing services for homes, including irrigation systems, boilers, and other residential applications.",
-    link: "#backflow-info"
+    title: "Discharge Pipe Repair",
+    description: "Discharge line inspection and repair to ensure proper sewage flow from your basement to the main sewer line.",
+    link: "#pump-info"
   },
   {
     icon: Clock,
-    title: "Emergency Testing",
-    description: "24/7 emergency backflow testing services for urgent compliance needs and unexpected system failures.",
-    link: "#backflow-info"
+    title: "Preventive Maintenance",
+    description: "Regular ejector pump maintenance to extend equipment life and catch problems before they cause basement flooding.",
+    link: "#pump-info"
   },
   {
     icon: DollarSign,
-    title: "Compliance Documentation",
-    description: "Complete reporting services with certified test results and compliance documentation for municipal submission.",
-    link: "#backflow-info"
+    title: "System Upgrades",
+    description: "Pump system upgrades including battery backup installation and alarm systems for added protection and peace of mind.",
+    link: "#pump-info"
   },
 ];
 
@@ -57,10 +57,10 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Backflow Testing Services
+            Ejector Pump Repair Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Professional backflow testing and prevention services for Boise homes and businesses. Certified testing to protect your water supply from contamination.
+            Professional ejector pump repair and replacement services for Augusta homes and businesses. Expert sewage pump solutions to protect your basement from flooding.
           </p>
         </div>
 
@@ -72,10 +72,10 @@ const Services = () => {
                 key={index}
                 className="group bg-slate-50 border border-slate-100 rounded-xl p-6 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 block h-full pointer-events-none"
               >
-                <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center mb-4 group-hover:bg-blue-600 transition-colors">
-                  <Icon className="w-6 h-6 text-blue-600 group-hover:text-white transition-colors" />
+                <div className="w-12 h-12 rounded-lg bg-orange-100 flex items-center justify-center mb-4 group-hover:bg-orange-600 transition-colors">
+                  <Icon className="w-6 h-6 text-orange-600 group-hover:text-white transition-colors" />
                 </div>
-                <h3 className="text-lg font-heading font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
+                <h3 className="text-lg font-heading font-bold text-slate-900 mb-2 group-hover:text-orange-600 transition-colors">
                   {service.title}
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed">

@@ -4,20 +4,20 @@ const RandomLinks = () => {
   // Randomly selected 4 links from the provided list
   const links = [
     {
-      name: "Freeze Proof Outdoor Faucet Replacement",
-      url: "https://freezeproofoutdoorfaucetreplacementoh.netlify.app/"
+      name: "Sewer Cleanout Installation Plano TX",
+      url: "https://sewercleanoutinstallationplanotx.vercel.app/"
     },
     {
-      name: "Emergency Sump Leak Detection",
-      url: "https://emergencyslableakdetectionnapervill.vercel.app/"
+      name: "Toilet Flange Repair Tallahassee",
+      url: "https://toiletflangerepairtallahassee.netlify.app/"
     },
     {
-      name: "Galvanized Pipe Replacement",
-      url: "https://galvanized-pipe-replacement-akron.lovable.app/"
+      name: "Greywater System Installation Tempe",
+      url: "https://greywatersysteminstallationtempe.vercel.app/"
     },
     {
-      name: "Tankless Water Heater Descaling",
-      url: "https://tanklesswaterheaterdescalingbellevu.vercel.app/"
+      name: "Attic Mold Remediation Josephine Texas",
+      url: "https://atticmoldremediationjosephinetexas.vercel.app/"
     }
   ];
 
@@ -32,7 +32,7 @@ const RandomLinks = () => {
             Explore our network of specialized plumbing and electrical services
           </p>
         </div>
-        
+
         <div className="flex flex-wrap justify-center gap-4">
           {links.map((link, index) => (
             <a
@@ -40,7 +40,7 @@ const RandomLinks = () => {
               href={link.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 rounded-lg hover:shadow-md hover:border-blue-300 transition-all duration-200 text-slate-700 hover:text-blue-600 font-medium"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 rounded-lg hover:shadow-md hover:border-orange-300 transition-all duration-200 text-slate-700 hover:text-orange-600 font-medium"
             >
               <Link className="w-4 h-4" />
               {link.name}

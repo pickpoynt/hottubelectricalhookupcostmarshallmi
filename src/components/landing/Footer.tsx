@@ -6,52 +6,52 @@ const Footer = () => {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Electrical panel upgrade Los Altos Hills | Los Altos Hills Panel Upgrade Experts",
-    "image": "https://images.unsplash.com/photo-1596319530447-e2a195f1c8d7?auto=format&fit=crop&q=80",
-    "telephone": "18449012684",
-    "email": "service@losaltoshillspanelupgradeexperts.com",
+    "name": "Ejector pump repair Augusta GA | Augusta Ejector Pump Experts",
+    "image": "/ejector_pump_hero_1769781716278.png",
+    "telephone": "8777921410",
+    "email": "service@augustaejectorpumpexperts.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Main Street",
-      "addressLocality": "Los Altos Hills",
-      "addressRegion": "CA",
-      "postalCode": "94022",
+      "addressLocality": "Augusta",
+      "addressRegion": "GA",
+      "postalCode": "30901",
       "addressCountry": "US"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "37.3688",
-      "longitude": "-122.1359"
+      "latitude": "33.4735",
+      "longitude": "-82.0105"
     },
-    "url": "https://electrical-panel-upgrade-los-altos-hills.com",
+    "url": "https://ejector-pump-repair-augusta-ga.com",
     "priceRange": "$$",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "07:00",
-        "closes": "19:00"
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
       }
     ],
     "sameAs": [],
     "areaServed": {
       "@type": "City",
-      "name": "Los Altos Hills",
+      "name": "Augusta",
       "containedInPlace": {
         "@type": "State",
-        "name": "California"
+        "name": "Georgia"
       }
     },
-    "description": "Professional electrical panel upgrade services in Los Altos Hills, California. We provide safe, code-compliant panel upgrades to meet modern electrical demands and ensure home safety.",
+    "description": "Professional ejector pump repair and replacement services in Augusta, Georgia. We provide emergency sewage ejector pump repair, maintenance, and installation for residential and commercial properties in Richmond County.",
     "services": [
-      "Electrical panel upgrade Los Altos Hills",
-      "Electrical panel replacement Los Altos Hills CA",
-      "Electrical panel installation Los Altos Hills",
-      "Electrical service panel upgrade",
-      "Electrical panel inspection Los Altos Hills",
-      "Breaker panel upgrade Los Altos Hills",
-      "Panel upgrade financing",
-      "Code compliance electrical work"
+      "Ejector pump repair Augusta GA",
+      "Sewage ejector pump replacement Augusta",
+      "Emergency pump repair Richmond County",
+      "Basement pump repair Augusta Georgia",
+      "Float switch repair Augusta",
+      "Pump basin cleaning",
+      "Check valve replacement",
+      "24/7 emergency pump service"
     ]
   };
 
@@ -64,17 +64,17 @@ const Footer = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center">
-                <span className="text-white font-heading font-bold text-lg">LAH</span>
+              <div className="w-10 h-10 rounded-lg bg-orange-600 flex items-center justify-center">
+                <span className="text-white font-heading font-bold text-lg">AEP</span>
               </div>
-              <span className="font-heading font-bold text-lg">Los Altos Hills Panel Upgrade Experts</span>
+              <span className="font-heading font-bold text-lg">Augusta Ejector Pump Experts</span>
             </div>
             <p className="text-slate-400 mb-4 text-sm leading-relaxed">
-              Professional electrical panel upgrade services for Los Altos Hills and Santa Clara County. We provide safe, code-compliant panel upgrades to meet modern electrical demands and ensure your property's safety.
+              Professional ejector pump repair services for Augusta and Richmond County. We provide emergency sewage pump repair to prevent basement flooding and protect your home.
             </p>
-            <div className="flex items-center gap-2 text-blue-500">
+            <div className="flex items-center gap-2 text-orange-500">
               <Shield className="w-4 h-4" />
-              <span className="text-sm font-medium">Licensed CA Electricians</span>
+              <span className="text-sm font-medium">Licensed GA Plumbers</span>
             </div>
           </div>
 
@@ -82,12 +82,12 @@ const Footer = () => {
           <div>
             <h3 className="font-heading font-bold text-lg mb-4">Our Services</h3>
             <ul className="space-y-2 text-slate-400 text-sm">
-              <li>Electrical Panel Upgrade</li>
-              <li>Panel Replacement Services</li>
-              <li>Service Panel Installation</li>
-              <li>Electrical Panel Inspection</li>
-              <li>Breaker Panel Upgrade</li>
-              <li>Code Compliance Check</li>
+              <li>Emergency Pump Repair</li>
+              <li>Sewage Pump Replacement</li>
+              <li>Float Switch Repair</li>
+              <li>Pump Basin Cleaning</li>
+              <li>Check Valve Service</li>
+              <li>Discharge Pipe Repair</li>
             </ul>
           </div>
 
@@ -96,20 +96,20 @@ const Footer = () => {
             <h3 className="font-heading font-bold text-lg mb-4">Contact Us</h3>
             <ul className="space-y-3 text-slate-400 text-sm">
               <li className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-blue-500" />
-                <a href="tel:18449012684" className="hover:text-white transition-colors">(844) 901-2684</a>
+                <Phone className="w-4 h-4 text-orange-500" />
+                <a href="tel:8777921410" className="hover:text-white transition-colors">(877) 792-1410</a>
               </li>
               <li className="flex items-center gap-2">
-                <Mail className="w-4 h-4 text-blue-500" />
-                <a href="mailto:service@sewardpanelupgradepros.com" className="hover:text-white transition-colors">service@sewardpanelupgradepros.com</a>
+                <Mail className="w-4 h-4 text-orange-500" />
+                <a href="mailto:service@augustaejectorpumpexperts.com" className="hover:text-white transition-colors">service@augustaejectorpumpexperts.com</a>
               </li>
               <li className="flex items-start gap-2">
-                <MapPin className="w-4 h-4 text-blue-500 mt-0.5" />
-                <span>Los Altos Hills, California<br />Santa Clara County</span>
+                <MapPin className="w-4 h-4 text-orange-500 mt-0.5" />
+                <span>Augusta, Georgia<br />Richmond County</span>
               </li>
               <li className="flex items-center gap-2">
-                <Clock className="w-4 h-4 text-blue-500" />
-                <span>Mon-Sat: 7AM-7PM</span>
+                <Clock className="w-4 h-4 text-orange-500" />
+                <span>24/7 Emergency Service</span>
               </li>
             </ul>
           </div>
@@ -118,14 +118,14 @@ const Footer = () => {
           <div>
             <h3 className="font-heading font-bold text-lg mb-4">Service Areas</h3>
             <ul className="space-y-1 text-slate-400 text-sm">
-              <li>Los Altos Hills, CA</li>
-              <li>Los Altos, CA</li>
-              <li>Palo Alto, CA</li>
-              <li>Mountain View, CA</li>
-              <li>Stanford, CA</li>
-              <li>Cupertino, CA</li>
-              <li>Santa Clara County</li>
-              <li>Silicon Valley</li>
+              <li>Augusta, GA</li>
+              <li>Martinez, GA</li>
+              <li>Evans, GA</li>
+              <li>Grovetown, GA</li>
+              <li>Hephzibah, GA</li>
+              <li>North Augusta, SC</li>
+              <li>Richmond County</li>
+              <li>Columbia County</li>
             </ul>
           </div>
         </div>
@@ -134,26 +134,26 @@ const Footer = () => {
         <div className="border-t border-slate-800 pt-8 mb-8">
           <h3 className="font-heading font-bold text-lg mb-4 text-center">Related Services</h3>
           <div className="flex flex-wrap justify-center gap-4 text-sm">
-            <a href="https://tanklesswaterheaterdescalingbellevu.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-slate-400 hover:text-blue-500 transition-colors">
-              Tankless Water Heater <ExternalLink className="w-3 h-3" />
+            <a href="https://sewercleanoutinstallationplanotx.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-slate-400 hover:text-orange-500 transition-colors">
+              Sewer Cleanout Installation <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://baseboardheaterinstallationseattlew.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-slate-400 hover:text-blue-500 transition-colors">
-              Baseboard Heater <ExternalLink className="w-3 h-3" />
+            <a href="https://toiletflangerepairtallahassee.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-slate-400 hover:text-orange-500 transition-colors">
+              Toilet Flange Repair <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://heatedfloorelectricalrepairfairhave.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-slate-400 hover:text-blue-500 transition-colors">
-              Heated Floor Repair <ExternalLink className="w-3 h-3" />
+            <a href="https://greywatersysteminstallationtempe.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-slate-400 hover:text-orange-500 transition-colors">
+              Greywater System Installation <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://smartswitchinstallationsignalmounta.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-slate-400 hover:text-blue-500 transition-colors">
-              Smart Switch Install <ExternalLink className="w-3 h-3" />
+            <a href="https://atticmoldremediationjosephinetexas.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-slate-400 hover:text-orange-500 transition-colors">
+              Attic Mold Remediation <ExternalLink className="w-3 h-3" />
             </a>
           </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
-          <p>© {currentYear} Los Altos Hills Panel Upgrade Experts. All rights reserved.</p>
+          <p>© {currentYear} Augusta Ejector Pump Experts. All rights reserved.</p>
           <div className="flex gap-6">
-            <span>Electrical panel upgrade Los Altos Hills</span>
+            <span>Ejector pump repair Augusta GA</span>
           </div>
         </div>
       </div>

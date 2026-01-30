@@ -8,10 +8,10 @@ const Contact = () => {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
-              Professional Backflow Testing Service for Boise
+              Professional Ejector Pump Repair Service for Augusta
             </h2>
             <p className="text-lg text-slate-300">
-              Contact us for a certified backflow test and compliance documentation
+              Contact us for emergency ejector pump repair and basement flooding prevention
             </p>
           </div>
 
@@ -19,12 +19,12 @@ const Contact = () => {
             {/* Contact Info */}
             <div className="space-y-6">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-lg bg-blue-700/60 flex items-center justify-center flex-shrink-0">
-                  <Phone className="w-6 h-6 text-blue-200" />
+                <div className="w-12 h-12 rounded-lg bg-orange-700/60 flex items-center justify-center flex-shrink-0">
+                  <Phone className="w-6 h-6 text-orange-200" />
                 </div>
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-1">Call Us Now</h3>
-                  <a href="tel:18777921410" className="text-blue-400 text-xl font-bold hover:text-blue-300 transition-colors">
+                  <a href="tel:8777921410" className="text-orange-400 text-xl font-bold hover:text-orange-300 transition-colors">
                     (877) 792-1410
                   </a>
                   <p className="text-slate-400 text-sm mt-1">24/7 Emergency Service Available</p>
@@ -32,58 +32,58 @@ const Contact = () => {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-lg bg-blue-700/60 flex items-center justify-center flex-shrink-0">
-                  <MapPin className="w-6 h-6 text-blue-200" />
+                <div className="w-12 h-12 rounded-lg bg-orange-700/60 flex items-center justify-center flex-shrink-0">
+                  <MapPin className="w-6 h-6 text-orange-200" />
                 </div>
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-1">Service Area</h3>
-                  <p className="text-slate-300">Boise, Idaho</p>
-                  <p className="text-slate-400 text-sm mt-1">Ada County & Surrounding Areas</p>
+                  <p className="text-slate-300">Augusta, Georgia</p>
+                  <p className="text-slate-400 text-sm mt-1">Richmond County & Surrounding Areas</p>
                 </div>
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-lg bg-blue-700/60 flex items-center justify-center flex-shrink-0">
-                  <Clock className="w-6 h-6 text-blue-200" />
+                <div className="w-12 h-12 rounded-lg bg-orange-700/60 flex items-center justify-center flex-shrink-0">
+                  <Clock className="w-6 h-6 text-orange-200" />
                 </div>
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-1">Business Hours</h3>
-                  <p className="text-slate-300">Monday - Saturday: 7AM - 7PM</p>
-                  <p className="text-slate-400 text-sm mt-1">Emergency service 24/7</p>
+                  <p className="text-slate-300">24/7 Emergency Service</p>
+                  <p className="text-slate-400 text-sm mt-1">Always available for pump emergencies</p>
                 </div>
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-lg bg-blue-700/60 flex items-center justify-center flex-shrink-0">
-                  <Shield className="w-6 h-6 text-blue-200" />
+                <div className="w-12 h-12 rounded-lg bg-orange-700/60 flex items-center justify-center flex-shrink-0">
+                  <Shield className="w-6 h-6 text-orange-200" />
                 </div>
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-1">Certified & Licensed</h3>
-                  <p className="text-slate-300">Idaho Licensed Plumbers</p>
+                  <p className="text-slate-300">Georgia Licensed Plumbers</p>
                   <p className="text-slate-400 text-sm mt-1">Full liability coverage for your protection</p>
                 </div>
               </div>
             </div>
 
             {/* CTA Card */}
-            <div className="bg-gradient-to-br from-blue-700 to-blue-800 rounded-2xl p-8 text-center shadow-2xl border border-blue-600/30">
+            <div className="bg-gradient-to-br from-orange-700 to-orange-800 rounded-2xl p-8 text-center shadow-2xl border border-orange-600/30">
               <div className="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center mx-auto mb-6">
                 <Phone className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-2xl font-heading font-bold mb-4">
-                Ready for Backflow Testing?
+                Need Emergency Pump Repair?
               </h3>
-              <p className="text-blue-100 mb-6">
-                Call now for a certified backflow test. Boise's trusted backflow testing experts ready to protect your water supply.
+              <p className="text-orange-100 mb-6">
+                Call now for emergency ejector pump repair. Augusta's trusted sewage pump experts ready to prevent basement flooding.
               </p>
-              <Button size="lg" className="w-full bg-white text-blue-700 hover:bg-blue-50 font-bold text-lg h-14 shadow-lg" asChild>
-                <a href="tel:18777921410" className="flex items-center justify-center gap-2">
+              <Button size="lg" className="w-full bg-white text-orange-700 hover:bg-orange-50 font-bold text-lg h-14 shadow-lg" asChild>
+                <a href="tel:8777921410" className="flex items-center justify-center gap-2">
                   <Phone className="w-5 h-5" />
                   (877) 792-1410
                 </a>
               </Button>
-              <p className="text-blue-200 text-sm mt-4">
-                Certified testing • Licensed pros • Compliance guaranteed
+              <p className="text-orange-200 text-sm mt-4">
+                Licensed plumbers • 24/7 emergency • Fast response
               </p>
             </div>
           </div>

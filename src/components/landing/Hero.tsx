@@ -11,12 +11,12 @@ interface HeroProps {
 const Hero = ({
   title = (
     <>
-      Backflow testing service Boise
-      <span className="block text-blue-400 mt-2">Boise Backflow Testing Experts: Protecting Your Water Supply.</span>
+      Ejector pump repair Augusta GA
+      <span className="block text-orange-400 mt-2">Augusta Ejector Pump Experts: Fast, Reliable Basement Pump Solutions.</span>
     </>
   ),
-  subtitle = "Professional backflow testing and prevention services for Boise homes and businesses. We provide certified testing to protect your water supply from contamination. Licensed technicians offering reliable compliance services you can trust.",
-  image = "https://images.unsplash.com/photo-1631016800696-5ea8801b3c1d?auto=format&fit=crop&q=80"
+  subtitle = "Professional ejector pump repair and replacement services for Augusta homes and businesses. We provide emergency sewage ejector pump repair to prevent basement flooding and sewage backup. Licensed plumbers serving Richmond County with 24/7 emergency service.",
+  image = "/ejector_pump_hero_1769781716278.png"
 }: HeroProps) => {
   return (
     <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
@@ -24,18 +24,18 @@ const Hero = ({
       <div className="absolute inset-0 z-0">
         <img
           src={image}
-          alt="Backflow testing service Boise"
+          alt="Ejector pump repair Augusta GA"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-slate-900/60" />
+        <div className="absolute inset-0 bg-slate-900/70" />
       </div>
 
       {/* Simple Content */}
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-3xl">
           <div className="animate-fade-in">
-            <span className="inline-block px-4 py-2 bg-blue-700/60 border border-blue-400/50 rounded-full text-blue-50 font-bold text-sm mb-6 backdrop-blur-md">
-              Boise's Trusted Backflow Testing Experts
+            <span className="inline-block px-4 py-2 bg-orange-700/60 border border-orange-400/50 rounded-full text-orange-50 font-bold text-sm mb-6 backdrop-blur-md">
+              Augusta's Trusted Ejector Pump Repair Experts
             </span>
           </div>
 
@@ -48,8 +48,8 @@ const Hero = ({
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-12 animate-fade-in-delay-2">
-            <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white border-none h-14 px-8 text-lg font-bold shadow-xl shadow-blue-900/40" asChild>
-              <a href="tel:18777921410" className="flex items-center gap-2">
+            <Button size="lg" className="bg-orange-600 hover:bg-orange-700 text-white border-none h-14 px-8 text-lg font-bold shadow-xl shadow-orange-900/40" asChild>
+              <a href="tel:8777921410" className="flex items-center gap-2">
                 <Phone className="w-5 h-5" />
                 Call (877) 792-1410
               </a>
@@ -58,22 +58,22 @@ const Hero = ({
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-white animate-fade-in-delay-3 drop-shadow-md">
             <div className="flex items-center gap-2">
-              <Shield className="w-5 h-5 text-blue-400" />
-              <span className="font-bold">Certified Testing</span>
+              <Shield className="w-5 h-5 text-orange-400" />
+              <span className="font-bold">Licensed Plumbers</span>
             </div>
             <div className="flex items-center gap-2">
-              <Droplets className="w-5 h-5 text-blue-400" />
-              <span className="font-bold">Water Safety</span>
+              <Droplets className="w-5 h-5 text-orange-400" />
+              <span className="font-bold">Sewage Experts</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-5 h-5 rounded-full bg-blue-600 flex items-center justify-center text-[10px] font-bold text-white">
-                ID
+              <div className="w-5 h-5 rounded-full bg-orange-600 flex items-center justify-center text-[10px] font-bold text-white">
+                GA
               </div>
-              <span className="font-bold">Boise Local</span>
+              <span className="font-bold">Augusta Local</span>
             </div>
             <div className="flex items-center gap-2">
-              <AlertTriangle className="w-5 h-5 text-blue-400" />
-              <span className="font-bold">Risk Prevention</span>
+              <AlertTriangle className="w-5 h-5 text-orange-400" />
+              <span className="font-bold">24/7 Emergency</span>
             </div>
           </div>
         </div>
