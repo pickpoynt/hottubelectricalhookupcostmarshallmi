@@ -1,43 +1,43 @@
-import { Shield, Zap, Clock, Home, HardHat, DollarSign } from "lucide-react";
+import { Shield, Droplets, Clock, Home, HardHat, DollarSign } from "lucide-react";
 
 const reasons = [
   {
     icon: Shield,
-    title: "Safety First Approach",
-    description: "We prioritize safety in every panel upgrade, ensuring all work meets current NEC codes and local regulations. Our experienced technicians follow strict safety protocols to protect your family and property."
+    title: "Certified Technicians",
+    description: "Our backflow testing technicians are certified by the American Backflow Prevention Association and maintain current Idaho DEQ certifications. We follow strict testing protocols to ensure accurate results and regulatory compliance."
   },
   {
-    icon: Zap,
-    title: "Code Compliant Work",
-    description: "All panel upgrades comply with National Electrical Code and local Seward requirements. We stay current with evolving electrical standards to ensure your panel passes inspections and provides reliable service."
+    icon: Droplets,
+    title: "Water Safety Focus",
+    description: "We specialize exclusively in backflow prevention and water safety protection. Our team understands the critical importance of preventing cross-contamination in Boise's water supply system."
   },
   {
     icon: Home,
-    title: "Seward Community Focused",
-    description: "We understand the unique electrical challenges in Seward, from older neighborhoods with vintage wiring to newer developments with high electrical demands. Our local expertise benefits every project."
+    title: "Boise Community Focused",
+    description: "We understand Boise's unique water infrastructure challenges, from seasonal irrigation demands to commercial development pressures. Our local expertise ensures solutions tailored to your specific property needs."
   },
   {
     icon: HardHat,
     title: "Licensed Professionals",
-    description: "Our electricians hold current Nebraska electrical licenses and maintain ongoing education on the latest panel technologies and safety standards. You get professional-grade workmanship every time."
+    description: "Our technicians hold current Idaho plumbing licenses and specialized backflow prevention certifications. We maintain ongoing education on the latest testing equipment and prevention technologies."
   },
   {
     icon: DollarSign,
     title: "Transparent Pricing",
-    description: "We provide detailed written estimates before work begins with no hidden fees. Our pricing is competitive while maintaining the highest quality standards for your electrical safety."
+    description: "We provide detailed written estimates before testing begins with no hidden fees. Our competitive pricing includes all testing, documentation, and reporting services required for compliance."
   },
   {
     icon: Clock,
     title: "Efficient Service",
-    description: "We respect your time with punctual appointments and efficient work practices. Most panel upgrades can be completed in a single day with minimal disruption to your daily routine."
+    description: "We respect your time with punctual appointments and efficient testing procedures. Most backflow tests can be completed in under an hour, with immediate results and documentation provided."
   }
 ];
 
 const stats = [
-  { number: "500+", label: "Panels Upgraded" },
-  { number: "100%", label: "Licensed & Insured" },
-  { number: "Licensed", label: "NE Electricians" },
-  { number: "Local", label: "Seward" }
+  { number: "1000+", label: "Devices Tested" },
+  { number: "100%", label: "Certified Technicians" },
+  { number: "Licensed", label: "ID Plumbers" },
+  { number: "Local", label: "Boise" }
 ];
 
 const WhyUs = () => {
@@ -46,10 +46,10 @@ const WhyUs = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Why Los Altos Hills Chooses Our Panel Upgrade Services
+            Why Boise Chooses Our Backflow Testing Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Combining electrical expertise with local knowledge to deliver safe, code-compliant panel upgrades that protect Los Altos Hills families and businesses.
+            Combining water safety expertise with local knowledge to deliver certified backflow testing that protects Boise families and businesses from water contamination.
           </p>
         </div>
 

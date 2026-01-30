@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Phone, Zap, Home, Wrench, Shield } from "lucide-react";
+import { Phone, Droplets, Shield, Wrench, AlertTriangle } from "lucide-react";
 import React from "react";
 
 interface HeroProps {
@@ -11,12 +11,12 @@ interface HeroProps {
 const Hero = ({
   title = (
     <>
-      Electrical panel upgrade Los Altos Hills
-      <span className="block text-blue-400 mt-2">Los Altos Hills Panel Upgrade Experts: Safe & Modern Electrical Systems.</span>
+      Backflow testing service Boise
+      <span className="block text-blue-400 mt-2">Boise Backflow Testing Experts: Protecting Your Water Supply.</span>
     </>
   ),
-  subtitle = "Professional electrical panel upgrade services for Los Altos Hills homes and businesses. We provide safe, code-compliant panel upgrades to meet modern electrical demands and ensure your property's safety. Licensed electricians offering reliable service you can trust.",
-  image = "https://images.unsplash.com/photo-1596319530447-e2a195f1c8d7?auto=format&fit=crop&q=80"
+  subtitle = "Professional backflow testing and prevention services for Boise homes and businesses. We provide certified testing to protect your water supply from contamination. Licensed technicians offering reliable compliance services you can trust.",
+  image = "https://images.unsplash.com/photo-1631016800696-5ea8801b3c1d?auto=format&fit=crop&q=80"
 }: HeroProps) => {
   return (
     <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
@@ -24,7 +24,7 @@ const Hero = ({
       <div className="absolute inset-0 z-0">
         <img
           src={image}
-          alt="Electrical panel upgrade Los Altos Hills"
+          alt="Backflow testing service Boise"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-slate-900/60" />
@@ -35,7 +35,7 @@ const Hero = ({
         <div className="max-w-3xl">
           <div className="animate-fade-in">
             <span className="inline-block px-4 py-2 bg-blue-700/60 border border-blue-400/50 rounded-full text-blue-50 font-bold text-sm mb-6 backdrop-blur-md">
-              Los Altos Hills' Trusted Panel Upgrade Experts
+              Boise's Trusted Backflow Testing Experts
             </span>
           </div>
 
@@ -49,9 +49,9 @@ const Hero = ({
 
           <div className="flex flex-col sm:flex-row gap-4 mb-12 animate-fade-in-delay-2">
             <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white border-none h-14 px-8 text-lg font-bold shadow-xl shadow-blue-900/40" asChild>
-              <a href="tel:18449012684" className="flex items-center gap-2">
+              <a href="tel:18777921410" className="flex items-center gap-2">
                 <Phone className="w-5 h-5" />
-                Call (844) 901-2684
+                Call (877) 792-1410
               </a>
             </Button>
           </div>
@@ -59,21 +59,21 @@ const Hero = ({
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-white animate-fade-in-delay-3 drop-shadow-md">
             <div className="flex items-center gap-2">
               <Shield className="w-5 h-5 text-blue-400" />
-              <span className="font-bold">Licensed & Insured</span>
+              <span className="font-bold">Certified Testing</span>
             </div>
             <div className="flex items-center gap-2">
-              <Zap className="w-5 h-5 text-blue-400" />
-              <span className="font-bold">Code Compliant</span>
+              <Droplets className="w-5 h-5 text-blue-400" />
+              <span className="font-bold">Water Safety</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-5 h-5 rounded-full bg-blue-600 flex items-center justify-center text-[10px] font-bold text-white">
-                CA
+                ID
               </div>
-              <span className="font-bold">Los Altos Hills Local</span>
+              <span className="font-bold">Boise Local</span>
             </div>
             <div className="flex items-center gap-2">
-              <Wrench className="w-5 h-5 text-blue-400" />
-              <span className="font-bold">Quality Work</span>
+              <AlertTriangle className="w-5 h-5 text-blue-400" />
+              <span className="font-bold">Risk Prevention</span>
             </div>
           </div>
         </div>

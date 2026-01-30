@@ -8,10 +8,10 @@ const Contact = () => {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
-              Professional Panel Upgrade Service for Los Altos Hills
+              Professional Backflow Testing Service for Boise
             </h2>
             <p className="text-lg text-slate-300">
-              Contact us for a free consultation and inspection
+              Contact us for a certified backflow test and compliance documentation
             </p>
           </div>
 
@@ -24,8 +24,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-1">Call Us Now</h3>
-                  <a href="tel:18449012684" className="text-blue-400 text-xl font-bold hover:text-blue-300 transition-colors">
-                    (844) 901-2684
+                  <a href="tel:18777921410" className="text-blue-400 text-xl font-bold hover:text-blue-300 transition-colors">
+                    (877) 792-1410
                   </a>
                   <p className="text-slate-400 text-sm mt-1">24/7 Emergency Service Available</p>
                 </div>
@@ -37,8 +37,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-1">Service Area</h3>
-                  <p className="text-slate-300">Los Altos Hills, California</p>
-                  <p className="text-slate-400 text-sm mt-1">Santa Clara County & Surrounding Areas</p>
+                  <p className="text-slate-300">Boise, Idaho</p>
+                  <p className="text-slate-400 text-sm mt-1">Ada County & Surrounding Areas</p>
                 </div>
               </div>
 
@@ -58,8 +58,8 @@ const Contact = () => {
                   <Shield className="w-6 h-6 text-blue-200" />
                 </div>
                 <div>
-                  <h3 className="font-heading font-bold text-lg mb-1">Licensed & Insured</h3>
-                  <p className="text-slate-300">California Licensed Electricians</p>
+                  <h3 className="font-heading font-bold text-lg mb-1">Certified & Licensed</h3>
+                  <p className="text-slate-300">Idaho Licensed Plumbers</p>
                   <p className="text-slate-400 text-sm mt-1">Full liability coverage for your protection</p>
                 </div>
               </div>
@@ -71,19 +71,19 @@ const Contact = () => {
                 <Phone className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-2xl font-heading font-bold mb-4">
-                Ready for a Panel Upgrade?
+                Ready for Backflow Testing?
               </h3>
               <p className="text-blue-100 mb-6">
-                Call now for a free consultation. Los Altos Hills' trusted panel upgrade experts ready to help with your electrical needs.
+                Call now for a certified backflow test. Boise's trusted backflow testing experts ready to protect your water supply.
               </p>
               <Button size="lg" className="w-full bg-white text-blue-700 hover:bg-blue-50 font-bold text-lg h-14 shadow-lg" asChild>
-                <a href="tel:18449012684" className="flex items-center justify-center gap-2">
+                <a href="tel:18777921410" className="flex items-center justify-center gap-2">
                   <Phone className="w-5 h-5" />
-                  (844) 901-2684
+                  (877) 792-1410
                 </a>
               </Button>
               <p className="text-blue-200 text-sm mt-4">
-                Free estimates • Licensed pros • Safe work
+                Certified testing • Licensed pros • Compliance guaranteed
               </p>
             </div>
           </div>

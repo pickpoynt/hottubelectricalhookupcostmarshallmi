@@ -1,53 +1,53 @@
-import { Zap, Home, Wrench, Shield, Settings, CircuitBoard, Clock, DollarSign } from "lucide-react";
+import { Droplets, Home, Wrench, Shield, Settings, AlertTriangle, Clock, DollarSign } from "lucide-react";
 
 const services = [
   {
-    icon: CircuitBoard,
-    title: "Electrical Panel Upgrade",
-    description: "Complete panel replacement with modern, code-compliant equipment designed to meet today's electrical demands safely and efficiently.",
-    link: "#panel-info"
+    icon: Droplets,
+    title: "Backflow Device Testing",
+    description: "Comprehensive testing of all backflow prevention devices to ensure proper operation and compliance with Idaho DEQ standards.",
+    link: "#backflow-info"
   },
   {
     icon: Shield,
-    title: "Panel Replacement Services",
-    description: "Full-service panel replacement from old, outdated equipment to modern circuit breaker panels with enhanced safety features.",
-    link: "#panel-info"
+    title: "Annual Compliance Testing",
+    description: "Mandatory annual testing services to meet Boise municipal requirements and maintain your property's water safety compliance.",
+    link: "#backflow-info"
   },
   {
     icon: Settings,
-    title: "Service Panel Installation",
-    description: "Professional installation of new electrical service panels to accommodate increased electrical loads and modern appliances.",
-    link: "#panel-info"
+    title: "Device Installation",
+    description: "Professional installation of new backflow prevention devices for residential, commercial, and industrial applications.",
+    link: "#backflow-info"
   },
   {
     icon: Wrench,
-    title: "Electrical Panel Inspection",
-    description: "Comprehensive panel inspections to identify potential hazards, code violations, and upgrade needs for safety and compliance.",
-    link: "#panel-info"
+    title: "Repair & Maintenance",
+    description: "Expert repair services and routine maintenance to keep your backflow prevention systems operating at peak efficiency.",
+    link: "#backflow-info"
   },
   {
-    icon: Zap,
-    title: "Breaker Panel Upgrade",
-    description: "Upgrade from outdated fuse boxes or obsolete breaker panels to modern, high-capacity circuit breaker systems.",
-    link: "#panel-info"
+    icon: AlertTriangle,
+    title: "Risk Assessment",
+    description: "Comprehensive evaluation of your property's cross-connection risks and recommendations for appropriate backflow prevention solutions.",
+    link: "#backflow-info"
   },
   {
     icon: Home,
-    title: "Residential Panel Services",
-    description: "Specialized panel services for homes including capacity assessments, load calculations, and upgrade recommendations.",
-    link: "#panel-info"
+    title: "Residential Services",
+    description: "Specialized backflow testing services for homes, including irrigation systems, boilers, and other residential applications.",
+    link: "#backflow-info"
   },
   {
     icon: Clock,
-    title: "Emergency Panel Service",
-    description: "24/7 emergency electrical panel service for urgent situations requiring immediate attention for safety or functionality.",
-    link: "#panel-info"
+    title: "Emergency Testing",
+    description: "24/7 emergency backflow testing services for urgent compliance needs and unexpected system failures.",
+    link: "#backflow-info"
   },
   {
     icon: DollarSign,
-    title: "Panel Upgrade Financing",
-    description: "Flexible financing options available for major panel upgrades to make essential electrical improvements affordable.",
-    link: "#panel-info"
+    title: "Compliance Documentation",
+    description: "Complete reporting services with certified test results and compliance documentation for municipal submission.",
+    link: "#backflow-info"
   },
 ];
 
@@ -57,10 +57,10 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Electrical Panel Services
+            Backflow Testing Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Professional electrical panel upgrade services for Los Altos Hills homes and businesses. Safe, code-compliant solutions for modern electrical demands.
+            Professional backflow testing and prevention services for Boise homes and businesses. Certified testing to protect your water supply from contamination.
           </p>
         </div>
 

@@ -13,12 +13,12 @@ const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const services = [
-    { name: "Electrical Panel Upgrade", href: "#panel-info" },
-    { name: "Panel Replacement Services", href: "#panel-info" },
-    { name: "Service Panel Installation", href: "#panel-info" },
-    { name: "Electrical Panel Inspection", href: "#panel-info" },
-    { name: "Breaker Panel Upgrade", href: "#panel-info" },
-    { name: "Code Compliance Check", href: "#panel-info" },
+    { name: "Backflow Device Testing", href: "#backflow-info" },
+    { name: "Annual Compliance Testing", href: "#backflow-info" },
+    { name: "Device Installation", href: "#backflow-info" },
+    { name: "Repair & Maintenance", href: "#backflow-info" },
+    { name: "Risk Assessment", href: "#backflow-info" },
+    { name: "Compliance Documentation", href: "#backflow-info" },
   ];
 
   return (
@@ -28,13 +28,13 @@ const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center shadow-md">
-              <span className="text-white font-heading font-bold text-lg">LAH</span>
+              <span className="text-white font-heading font-bold text-lg">BTE</span>
             </div>
             <div>
               <h1 className="font-heading font-bold text-lg text-slate-900 leading-tight">
-                Los Altos Hills Panel Upgrade Experts
+                Boise Backflow Testing Experts
               </h1>
-              <p className="text-xs text-slate-500">Electrical Panel Specialists</p>
+              <p className="text-xs text-slate-500">Water Safety Specialists</p>
             </div>
           </Link>
 
@@ -66,9 +66,9 @@ const Header = () => {
           {/* CTA */}
           <div className="hidden md:flex items-center gap-4">
             <Button className="bg-blue-600 hover:bg-blue-700 text-white" size="lg" asChild>
-              <a href="tel:18449012684" className="flex items-center gap-2">
+              <a href="tel:18777921410" className="flex items-center gap-2">
                 <Phone className="w-5 h-5" />
-                (844) 901-2684
+                (877) 792-1410
               </a>
             </Button>
           </div>
@@ -109,9 +109,9 @@ const Header = () => {
                 Contact
               </a>
               <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white" size="lg" asChild>
-                <a href="tel:18449012684" className="flex items-center justify-center gap-2">
+                <a href="tel:18777921410" className="flex items-center justify-center gap-2">
                   <Phone className="w-5 h-5" />
-                  (844) 901-2684
+                  (877) 792-1410
                 </a>
               </Button>
             </nav>

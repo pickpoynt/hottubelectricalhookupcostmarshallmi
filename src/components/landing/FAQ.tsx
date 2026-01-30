@@ -7,36 +7,36 @@ import {
 
 const faqs = [
   {
-    question: "How do I know if my electrical panel needs an upgrade?",
-    answer: "Signs include frequent breaker trips, burning smells, sparking, buzzing sounds, warm outlets, or having a 60-amp panel in a modern home. If you're experiencing any of these issues, contact us for a professional inspection."
+    question: "How often do I need backflow testing in Boise?",
+    answer: "Idaho DEQ requires annual testing for most commercial properties and high-risk residential applications. Some properties may require testing every 3-5 years based on risk classification. We'll help determine your specific testing schedule."
   },
   {
-    question: "How long does an electrical panel upgrade take?",
-    answer: "Most residential panel upgrades can be completed in one day. The timeline depends on the complexity of your existing system and the type of new panel being installed. Our technicians will provide a more accurate timeframe during your estimate."
+    question: "How long does a backflow test take?",
+    answer: "Most backflow tests can be completed in 30-60 minutes. The exact time depends on the type of device, accessibility, and whether any issues are discovered during testing that require immediate attention."
   },
   {
-    question: "Do I need a permit for an electrical panel upgrade?",
-    answer: "Yes, electrical panel upgrades require permits in Seward, Nebraska. We handle all permit requirements as part of our service, ensuring your upgrade meets all local codes and passes inspection."
+    question: "Do I need a permit for backflow testing?",
+    answer: "Backflow testing itself doesn't require a permit, but installation of new backflow prevention devices may require permits in Boise. We handle all permit requirements and ensure compliance with local codes."
   },
   {
-    question: "What amperage panel do I need?",
-    answer: "Most modern homes require at least 150-200 amp panels. The exact amperage depends on your home's size, electrical appliances, and future plans. We'll calculate your specific needs during our assessment."
+    question: "What types of backflow devices do you test?",
+    answer: "We test all types of backflow prevention devices including reduced pressure zone (RPZ) assemblies, pressure vacuum breakers (PVB), double check valve assemblies (DCVA), and atmospheric vacuum breakers (AVB)."
   },
   {
-    question: "Can I stay in my home during the panel upgrade?",
-    answer: "Yes, you can remain in your home during the upgrade. There will be brief periods where power is disconnected while we connect the new panel, but we work efficiently to minimize these interruptions."
+    question: "What happens if my device fails the test?",
+    answer: "If your backflow device fails testing, we'll explain the specific issues and provide immediate repair options. In most cases, we can repair or replace the device during the same visit to restore compliance quickly."
   },
   {
-    question: "Will my insurance cover the panel upgrade?",
-    answer: "Some insurance policies may cover panel upgrades if they're required due to safety issues or if you're experiencing claims related to electrical problems. Check with your insurance provider for specific coverage details."
+    question: "Do you provide compliance documentation?",
+    answer: "Yes, we provide complete certified test reports and compliance documentation that meets Idaho DEQ requirements. These documents are essential for municipal submission and maintaining your property's compliance status."
   },
   {
-    question: "What brands of electrical panels do you install?",
-    answer: "We install top-quality panels from trusted manufacturers like Square D, Siemens, GE, and Eaton. We'll recommend the best option based on your specific needs, budget, and local code requirements."
+    question: "What are the signs of backflow problems?",
+    answer: "Common signs include discolored water, unusual tastes or odors, reduced water pressure, or visible backflow prevention devices that appear damaged or leaking. If you notice any of these issues, contact us immediately."
   },
   {
-    question: "Do you offer financing for panel upgrades?",
-    answer: "Yes, we offer financing options for qualified customers. Panel upgrades are an important safety investment, and we work with local financing partners to make them more affordable."
+    question: "Do residential properties need backflow testing?",
+    answer: "Residential properties with irrigation systems, boilers, or other cross-connection risks typically require backflow prevention devices and testing. We can assess your specific property needs and recommend appropriate solutions."
   }
 ];
 
@@ -47,10 +47,10 @@ const FAQ = () => {
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-              Electrical Panel Upgrade FAQs
+              Backflow Testing FAQs
             </h2>
             <p className="text-lg text-slate-600">
-              Common questions about electrical panel services in Los Altos Hills, CA.
+              Common questions about backflow testing services in Boise, ID.
             </p>
           </div>
 
