@@ -47,6 +47,7 @@
     --gradient-hero: linear-gradient(135deg, hsl(215 65% 18%) 0%, hsl(215 45% 35%) 100%);
     --gradient-copper: linear-gradient(135deg, hsl(25 70% 45%) 0%, hsl(30 60% 55%) 100%);
     --gradient-overlay: linear-gradient(180deg, hsla(215 65% 18% / 0.85) 0%, hsla(215 45% 35% / 0.7) 100%);
+    --gradient-hottub: linear-gradient(135deg, #1e3a8a 0%, #0c4a6e 50%, #0369a1 100%);
 
     --shadow-sm: 0 1px 2px hsla(215 25% 15% / 0.05);
     --shadow-md: 0 4px 12px hsla(215 25% 15% / 0.1);
@@ -128,6 +129,10 @@
   .animate-fade-in-delay-3 {
     animation: fadeIn 0.6s ease-out 0.3s forwards;
     opacity: 0;
+  }
+
+  .bg-gradient-hottub {
+    background-image: var(--gradient-hottub);
   }
 }
 

@@ -1,43 +1,43 @@
-import { Shield, Droplets, Clock, Home, HardHat, DollarSign } from "lucide-react";
+import { Shield, Zap, Clock, Home, HardHat, DollarSign } from "lucide-react";
 
 const reasons = [
   {
     icon: Shield,
-    title: "Licensed Plumbers",
-    description: "Our ejector pump technicians are licensed Georgia plumbers with specialized training in sewage pump systems. We follow strict safety protocols when working with basement sewage systems to protect your health and home."
+    title: "Licensed Electricians",
+    description: "Our hot tub electrical technicians are licensed Michigan electricians with specialized training in spa electrical systems. We follow strict safety protocols and National Electrical Code standards for your protection."
   },
   {
-    icon: Droplets,
-    title: "Sewage System Experts",
-    description: "We specialize in ejector pump repair and sewage handling systems. Our team understands the critical importance of preventing basement flooding and sewage backup in Augusta homes."
+    icon: Zap,
+    title: "Electrical Safety Experts",
+    description: "We specialize in hot tub electrical installations with GFCI protection, proper grounding, and 220V wiring. Our team understands the critical importance of electrical safety for spa operation in Marshall homes."
   },
   {
     icon: Home,
-    title: "Augusta Community Focused",
-    description: "We understand Augusta's unique basement challenges, from high water tables to aging pump systems. Our local expertise ensures solutions tailored to Richmond County properties."
+    title: "Marshall Community Focused",
+    description: "We understand Marshall's unique electrical challenges, from seasonal weather effects to local permitting requirements. Our local expertise ensures solutions tailored to Calhoun County properties."
   },
   {
     icon: HardHat,
     title: "Emergency Response",
-    description: "We provide 24/7 emergency ejector pump repair services because we know sewage backup can't wait. Fast response times to prevent basement flooding and minimize damage to your property."
+    description: "We provide 24/7 emergency hot tub electrical repair services because electrical issues can compromise spa safety. Fast response times to restore safe operation and minimize downtime."
   },
   {
     icon: DollarSign,
     title: "Transparent Pricing",
-    description: "We provide detailed written estimates before work begins with no hidden fees. Our competitive pricing includes all labor, parts, and proper disposal of sewage waste materials."
+    description: "We provide detailed written estimates before work begins with no hidden fees. Our competitive pricing includes all labor, materials, and permit fees for complete electrical installations."
   },
   {
     icon: Clock,
     title: "Reliable Service",
-    description: "We respect your time with punctual appointments and efficient pump repairs. Most ejector pump repairs can be completed in a few hours, with immediate testing to ensure proper operation."
+    description: "We respect your time with punctual appointments and efficient electrical installations. Most hot tub hookups can be completed in one visit, with immediate testing to ensure proper operation."
   }
 ];
 
 const stats = [
-  { number: "500+", label: "Pumps Repaired" },
-  { number: "100%", label: "Licensed Plumbers" },
+  { number: "200+", label: "Hot Tubs Wired" },
+  { number: "100%", label: "Licensed Electricians" },
   { number: "24/7", label: "Emergency Service" },
-  { number: "Local", label: "Augusta" }
+  { number: "Local", label: "Marshall" }
 ];
 
 const WhyUs = () => {
@@ -46,10 +46,10 @@ const WhyUs = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Why Augusta Chooses Our Ejector Pump Repair Services
+            Why Marshall Chooses Our Hot Tub Electrical Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Combining sewage system expertise with local knowledge to deliver reliable ejector pump repair that protects Augusta families and businesses from basement flooding.
+            Combining electrical expertise with local knowledge to deliver reliable hot tub electrical installations that protect Marshall families and ensure safe spa operation.
           </p>
         </div>
 

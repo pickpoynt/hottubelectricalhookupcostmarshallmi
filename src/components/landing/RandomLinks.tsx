@@ -4,20 +4,20 @@ const RandomLinks = () => {
   // Randomly selected 4 links from the provided list
   const links = [
     {
-      name: "Sewer Cleanout Installation Plano TX",
-      url: "https://sewercleanoutinstallationplanotx.vercel.app/"
+      name: "Generator Interlock Kit Installation MA",
+      url: "https://generatorinterlockkitinstallationma.vercel.app/"
     },
     {
-      name: "Toilet Flange Repair Tallahassee",
-      url: "https://toiletflangerepairtallahassee.netlify.app/"
+      name: "Aluminum Wiring Replacement Naperville IL",
+      url: "https://aluminumwiringreplacementnapervilleil.netlify.app/"
     },
     {
-      name: "Greywater System Installation Tempe",
-      url: "https://greywatersysteminstallationtempe.vercel.app/"
+      name: "Backflow Testing Service Boise",
+      url: "https://backflowtestingserviceboise.vercel.app/"
     },
     {
-      name: "Attic Mold Remediation Josephine Texas",
-      url: "https://atticmoldremediationjosephinetexas.vercel.app/"
+      name: "Electrical Panel Upgrade Los Altos Hills",
+      url: "https://electricalpanelupgradelosaltoshills.vercel.app/"
     }
   ];
 

@@ -13,12 +13,12 @@ const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const services = [
-    { name: "Emergency Pump Repair", href: "#pump-info" },
-    { name: "Sewage Pump Replacement", href: "#pump-info" },
-    { name: "Float Switch Repair", href: "#pump-info" },
-    { name: "Pump Basin Cleaning", href: "#pump-info" },
-    { name: "Check Valve Replacement", href: "#pump-info" },
-    { name: "24/7 Emergency Service", href: "#pump-info" },
+    { name: "Hot Tub Electrical Hookup", href: "#hottub-info" },
+    { name: "GFCI Spa Wiring", href: "#hottub-info" },
+    { name: "220V Installation", href: "#hottub-info" },
+    { name: "Permit Assistance", href: "#hottub-info" },
+    { name: "Existing Hot Tub Upgrades", href: "#hottub-info" },
+    { name: "24/7 Emergency Service", href: "#hottub-info" },
   ];
 
   return (
@@ -32,9 +32,9 @@ const Header = () => {
             </div>
             <div>
               <h1 className="font-heading font-bold text-lg text-slate-900 leading-tight">
-                Augusta Ejector Pump Experts
+                Marshall Hot Tub Electricians
               </h1>
-              <p className="text-xs text-slate-500">Basement Pump Specialists</p>
+              <p className="text-xs text-slate-500">Spa Electrical Specialists</p>
             </div>
           </Link>
 

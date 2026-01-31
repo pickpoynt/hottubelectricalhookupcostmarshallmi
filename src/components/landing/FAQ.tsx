@@ -7,36 +7,36 @@ import {
 
 const faqs = [
   {
-    question: "How do I know if my ejector pump needs repair?",
-    answer: "Common signs include strange grinding or humming noises, sewage odors in your basement, slow drainage from basement fixtures, visible sewage in the pump basin, or the pump running constantly. If you notice any of these issues in your Augusta home, call us immediately to prevent basement flooding."
+    question: "Do I need a permit for hot tub electrical installation in Marshall?",
+    answer: "Yes, electrical permits are required for all hot tub installations in Calhoun County. We handle the complete permit process including application, inspections, and code compliance to ensure your installation meets Michigan electrical standards."
   },
   {
-    question: "How long does an ejector pump repair take?",
-    answer: "Most ejector pump repairs can be completed in 2-4 hours. The exact time depends on the specific issue - float switch replacements are quick, while motor or impeller repairs may take longer. We work efficiently to restore your basement plumbing as quickly as possible."
+    question: "How long does hot tub electrical installation take?",
+    answer: "Most hot tub electrical hookups can be completed in 4-6 hours for new installations. Existing hot tub upgrades typically take 2-3 hours. The exact time depends on site conditions, panel capacity, and permit requirements."
   },
   {
-    question: "What causes ejector pumps to fail?",
-    answer: "Common causes include clogged impellers from debris, failed float switches, burned-out motors, check valve failures, and power outages. Regular maintenance can prevent many of these issues. We inspect all components during repairs to catch potential problems early."
+    question: "What electrical requirements do hot tubs have?",
+    answer: "Hot tubs require dedicated 220V circuits with GFCI protection. Typical amperage ranges from 30-50 amps depending on tub size and features. We assess your electrical panel capacity and install proper wiring, conduit, and disconnect switches."
   },
   {
-    question: "Can I use my basement bathroom while the pump is broken?",
-    answer: "No, you should avoid using basement plumbing fixtures when your ejector pump isn't working. Without a functioning pump, sewage cannot be removed from the basin and will overflow into your basement. Call us for emergency repair service in Augusta."
+    question: "Can I install my own hot tub electrical system?",
+    answer: "While DIY installation is possible, we strongly recommend hiring licensed electricians. Hot tub electrical work involves high voltage, GFCI requirements, and permit compliance. Professional installation ensures safety, code compliance, and warranty protection."
   },
   {
-    question: "How often should ejector pumps be serviced?",
-    answer: "We recommend annual ejector pump maintenance for Richmond County homes. Regular service includes cleaning the basin, testing the float switch, inspecting the check valve, and verifying proper pump operation. This preventive maintenance extends pump life and prevents emergency failures."
+    question: "How much does hot tub electrical hookup cost in Marshall?",
+    answer: "Costs vary based on installation complexity, distance from electrical panel, and permit requirements. Simple installations start around $800-1,200, while complex setups with panel upgrades can range from $1,500-3,000. We provide free detailed estimates."
   },
   {
-    question: "Do you offer emergency ejector pump repair?",
-    answer: "Yes, we provide 24/7 emergency ejector pump repair services throughout Augusta and Richmond County. Sewage backup is a health hazard that requires immediate attention. Call (877) 792-1410 anytime for emergency service."
+    question: "Do you offer emergency hot tub electrical repair?",
+    answer: "Yes, we provide 24/7 emergency electrical repair services throughout Marshall and Calhoun County. Electrical issues affecting hot tub safety require immediate attention. Call (877) 792-1410 anytime for emergency service."
   },
   {
-    question: "What's the difference between a sump pump and ejector pump?",
-    answer: "Sump pumps handle clean groundwater, while ejector pumps handle sewage from basement bathrooms, laundry, and other fixtures. Ejector pumps have sealed basins and grind solid waste before pumping it to your main sewer line. They require specialized repair expertise."
+    question: "What's included in your hot tub electrical service?",
+    answer: "Our complete service includes site assessment, permit processing, electrical panel evaluation, proper wiring installation, GFCI protection, grounding, weatherproof connections, and final inspection. We ensure full code compliance and safe operation."
   },
   {
-    question: "How long do ejector pumps last?",
-    answer: "With proper maintenance, ejector pumps typically last 7-10 years. Factors affecting lifespan include usage frequency, water quality, and maintenance. If your Augusta home's pump is over 7 years old and experiencing frequent issues, replacement may be more cost-effective than continued repairs."
+    question: "How do I prepare for hot tub electrical installation?",
+    answer: "Clear access to your electrical panel and hot tub location. Ensure the area is dry and safe for work. Have your hot tub's electrical specifications available. We handle everything else including permits, materials, and cleanup."
   }
 ];
 
@@ -47,10 +47,10 @@ const FAQ = () => {
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-              Ejector Pump Repair FAQs
+              Hot Tub Electrical FAQs
             </h2>
             <p className="text-lg text-slate-600">
-              Common questions about ejector pump repair services in Augusta, GA.
+              Common questions about hot tub electrical installation services in Marshall, MI.
             </p>
           </div>
 

@@ -6,24 +6,24 @@ const Footer = () => {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Ejector pump repair Augusta GA | Augusta Ejector Pump Experts",
-    "image": "/ejector_pump_hero_1769781716278.png",
+    "name": "Hot tub electrical hookup cost Marshall MI | Marshall Hot Tub Electricians",
+    "image": "/hottub_electrical_hero.jpg",
     "telephone": "8777921410",
-    "email": "service@augustaejectorpumpexperts.com",
+    "email": "service@marshallhottubelectricians.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Main Street",
-      "addressLocality": "Augusta",
-      "addressRegion": "GA",
-      "postalCode": "30901",
+      "addressLocality": "Marshall",
+      "addressRegion": "MI",
+      "postalCode": "49068",
       "addressCountry": "US"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "33.4735",
-      "longitude": "-82.0105"
+      "latitude": "42.2695",
+      "longitude": "-85.2172"
     },
-    "url": "https://ejector-pump-repair-augusta-ga.com",
+    "url": "https://hottub-electrical-hookup-marshall-mi.com",
     "priceRange": "$$",
     "openingHoursSpecification": [
       {
@@ -36,22 +36,22 @@ const Footer = () => {
     "sameAs": [],
     "areaServed": {
       "@type": "City",
-      "name": "Augusta",
+      "name": "Marshall",
       "containedInPlace": {
         "@type": "State",
-        "name": "Georgia"
+        "name": "Michigan"
       }
     },
-    "description": "Professional ejector pump repair and replacement services in Augusta, Georgia. We provide emergency sewage ejector pump repair, maintenance, and installation for residential and commercial properties in Richmond County.",
+    "description": "Professional hot tub electrical installation and spa wiring services in Marshall, Michigan. We provide expert hot tub electrical hookup, GFCI protection, 220V wiring, and permit assistance for safe spa operation in Calhoun County.",
     "services": [
-      "Ejector pump repair Augusta GA",
-      "Sewage ejector pump replacement Augusta",
-      "Emergency pump repair Richmond County",
-      "Basement pump repair Augusta Georgia",
-      "Float switch repair Augusta",
-      "Pump basin cleaning",
-      "Check valve replacement",
-      "24/7 emergency pump service"
+      "Hot tub electrical hookup Marshall MI",
+      "GFCI spa wiring Marshall",
+      "220V hot tub installation",
+      "Hot tub electrical permit Marshall",
+      "Existing hot tub upgrades",
+      "Outdoor electrical solutions",
+      "New construction wiring",
+      "24/7 emergency electrical service"
     ]
   };
 
@@ -65,16 +65,16 @@ const Footer = () => {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <div className="w-10 h-10 rounded-lg bg-orange-600 flex items-center justify-center">
-                <span className="text-white font-heading font-bold text-lg">AEP</span>
+                <span className="text-white font-heading font-bold text-lg">MHE</span>
               </div>
-              <span className="font-heading font-bold text-lg">Augusta Ejector Pump Experts</span>
+              <span className="font-heading font-bold text-lg">Marshall Hot Tub Electricians</span>
             </div>
             <p className="text-slate-400 mb-4 text-sm leading-relaxed">
-              Professional ejector pump repair services for Augusta and Richmond County. We provide emergency sewage pump repair to prevent basement flooding and protect your home.
+              Professional hot tub electrical installation services for Marshall and Calhoun County. We provide expert spa wiring and electrical solutions to ensure safe hot tub operation.
             </p>
             <div className="flex items-center gap-2 text-orange-500">
               <Shield className="w-4 h-4" />
-              <span className="text-sm font-medium">Licensed GA Plumbers</span>
+              <span className="text-sm font-medium">Licensed MI Electricians</span>
             </div>
           </div>
 
@@ -82,12 +82,12 @@ const Footer = () => {
           <div>
             <h3 className="font-heading font-bold text-lg mb-4">Our Services</h3>
             <ul className="space-y-2 text-slate-400 text-sm">
-              <li>Emergency Pump Repair</li>
-              <li>Sewage Pump Replacement</li>
-              <li>Float Switch Repair</li>
-              <li>Pump Basin Cleaning</li>
-              <li>Check Valve Service</li>
-              <li>Discharge Pipe Repair</li>
+              <li>Hot Tub Electrical Hookup</li>
+              <li>GFCI Spa Wiring</li>
+              <li>220V Installation</li>
+              <li>Permit Assistance</li>
+              <li>Existing Hot Tub Upgrades</li>
+              <li>Outdoor Electrical Solutions</li>
             </ul>
           </div>
 
@@ -101,11 +101,11 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-orange-500" />
-                <a href="mailto:service@augustaejectorpumpexperts.com" className="hover:text-white transition-colors">service@augustaejectorpumpexperts.com</a>
+                <a href="mailto:service@marshallhottubelectricians.com" className="hover:text-white transition-colors">service@marshallhottubelectricians.com</a>
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-orange-500 mt-0.5" />
-                <span>Augusta, Georgia<br />Richmond County</span>
+                <span>Marshall, Michigan<br />Calhoun County</span>
               </li>
               <li className="flex items-center gap-2">
                 <Clock className="w-4 h-4 text-orange-500" />
@@ -118,14 +118,14 @@ const Footer = () => {
           <div>
             <h3 className="font-heading font-bold text-lg mb-4">Service Areas</h3>
             <ul className="space-y-1 text-slate-400 text-sm">
-              <li>Augusta, GA</li>
-              <li>Martinez, GA</li>
-              <li>Evans, GA</li>
-              <li>Grovetown, GA</li>
-              <li>Hephzibah, GA</li>
-              <li>North Augusta, SC</li>
-              <li>Richmond County</li>
-              <li>Columbia County</li>
+              <li>Marshall, MI</li>
+              <li>Battle Creek, MI</li>
+              <li>Athens, MI</li>
+              <li>Albion, MI</li>
+              <li>Tekonsha, MI</li>
+              <li>Homer, MI</li>
+              <li>Calhoun County</li>
+              <li>Jackson County</li>
             </ul>
           </div>
         </div>
@@ -134,26 +134,26 @@ const Footer = () => {
         <div className="border-t border-slate-800 pt-8 mb-8">
           <h3 className="font-heading font-bold text-lg mb-4 text-center">Related Services</h3>
           <div className="flex flex-wrap justify-center gap-4 text-sm">
-            <a href="https://sewercleanoutinstallationplanotx.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
-              Sewer Cleanout Installation <ExternalLink className="w-3 h-3" />
+            <a href="https://generatorinterlockkitinstallationma.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
+              Generator Interlock Kit <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://toiletflangerepairtallahassee.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
-              Toilet Flange Repair <ExternalLink className="w-3 h-3" />
+            <a href="https://aluminumwiringreplacementnapervilleil.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
+              Aluminum Wiring <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://greywatersysteminstallationtempe.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
-              Greywater System Installation <ExternalLink className="w-3 h-3" />
+            <a href="https://backflowtestingserviceboise.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
+              Backflow Testing <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://atticmoldremediationjosephinetexas.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
-              Attic Mold Remediation <ExternalLink className="w-3 h-3" />
+            <a href="https://electricalpanelupgradelosaltoshills.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
+              Electrical Panel Upgrade <ExternalLink className="w-3 h-3" />
             </a>
           </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
-          <p>© {currentYear} Augusta Ejector Pump Experts. All rights reserved.</p>
+          <p>© {currentYear} Marshall Hot Tub Electricians. All rights reserved.</p>
           <div className="flex gap-6">
-            <span>Ejector pump repair Augusta GA</span>
+            <span>Hot tub electrical hookup Marshall MI</span>
           </div>
         </div>
       </div>

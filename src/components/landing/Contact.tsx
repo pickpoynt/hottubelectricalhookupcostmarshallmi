@@ -8,10 +8,10 @@ const Contact = () => {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
-              Professional Ejector Pump Repair Service for Augusta
+              Professional Hot Tub Electrical Service for Marshall
             </h2>
             <p className="text-lg text-slate-300">
-              Contact us for emergency ejector pump repair and basement flooding prevention
+              Contact us for emergency hot tub electrical repair and safe spa installation
             </p>
           </div>
 
@@ -27,7 +27,7 @@ const Contact = () => {
                   <a href="tel:8777921410" className="text-orange-400 text-xl font-bold hover:text-orange-300 transition-colors">
                     (877) 792-1410
                   </a>
-                  <p className="text-slate-400 text-sm mt-1">24/7 Emergency Service Available</p>
+                  <p className="text-slate-400 text-sm mt-1">24/7 Emergency Electrical Service</p>
                 </div>
               </div>
 
@@ -37,8 +37,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-1">Service Area</h3>
-                  <p className="text-slate-300">Augusta, Georgia</p>
-                  <p className="text-slate-400 text-sm mt-1">Richmond County & Surrounding Areas</p>
+                  <p className="text-slate-300">Marshall, Michigan</p>
+                  <p className="text-slate-400 text-sm mt-1">Calhoun County & Surrounding Areas</p>
                 </div>
               </div>
 
@@ -49,7 +49,7 @@ const Contact = () => {
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-1">Business Hours</h3>
                   <p className="text-slate-300">24/7 Emergency Service</p>
-                  <p className="text-slate-400 text-sm mt-1">Always available for pump emergencies</p>
+                  <p className="text-slate-400 text-sm mt-1">Always available for electrical emergencies</p>
                 </div>
               </div>
 
@@ -59,7 +59,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-1">Certified & Licensed</h3>
-                  <p className="text-slate-300">Georgia Licensed Plumbers</p>
+                  <p className="text-slate-300">Michigan Licensed Electricians</p>
                   <p className="text-slate-400 text-sm mt-1">Full liability coverage for your protection</p>
                 </div>
               </div>
@@ -71,10 +71,10 @@ const Contact = () => {
                 <Phone className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-2xl font-heading font-bold mb-4">
-                Need Emergency Pump Repair?
+                Need Emergency Electrical Service?
               </h3>
               <p className="text-orange-100 mb-6">
-                Call now for emergency ejector pump repair. Augusta's trusted sewage pump experts ready to prevent basement flooding.
+                Call now for emergency hot tub electrical repair. Marshall's trusted electrical experts ready to restore safe spa operation.
               </p>
               <Button size="lg" className="w-full bg-white text-orange-700 hover:bg-orange-50 font-bold text-lg h-14 shadow-lg" asChild>
                 <a href="tel:8777921410" className="flex items-center justify-center gap-2">
@@ -83,7 +83,7 @@ const Contact = () => {
                 </a>
               </Button>
               <p className="text-orange-200 text-sm mt-4">
-                Licensed plumbers • 24/7 emergency • Fast response
+                Licensed electricians • 24/7 emergency • Fast response
               </p>
             </div>
           </div>
